@@ -1,6 +1,5 @@
-# 🚀 ColdMail Pro - AI-Powered Cold Email Generator
+# 🚀 AIReach - AI-Powered Cold Email Generator
 
-![ColdMail Pro Banner](https://img.shields.io/badge/ColdMail-Pro-black?style=for-the-badge&logo=maildotru&logoColor=gold)
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?style=for-the-badge&logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red?style=for-the-badge&logo=streamlit)
 ![Groq AI](https://img.shields.io/badge/Groq_AI-LLM-green?style=for-the-badge&logo=openai)
@@ -21,7 +20,7 @@
 
 ## 🎯 Overview
 
-**ColdMail Pro** is an enterprise-grade AI application that generates personalized cold emails for job applications and business outreach. Built with cutting-edge LLM technology, it intelligently analyzes job descriptions and matches them with relevant portfolio projects to create highly targeted, conversion-optimized emails.
+**AiReach** is an enterprise-grade AI application that generates personalized cold emails for job applications and business outreach. Built with cutting-edge LLM technology, it intelligently analyzes job descriptions and matches them with relevant portfolio projects to create highly targeted, conversion-optimized emails.
 
 ### 🎖️ **Key Achievements**
 - **95% faster** email creation compared to manual writing
@@ -287,26 +286,11 @@ copies or substantial portions of the Software.
 - **Email**: [pranavnaik355@gmail.com]
 - **GitHub**: [PranavNaik16](https://github.com/PranavNaik16)
 
-### 🌐 **Project Links**
-- **Repository**: [https://github.com/yourusername/coldmail-pro](https://github.com/yourusername/coldmail-pro)
-- **Issue Tracker**: [https://github.com/yourusername/coldmail-pro/issues](https://github.com/yourusername/coldmail-pro/issues)
-- **Live Demo**: [https://coldmail-pro.streamlit.app](https://coldmail-pro.streamlit.app) *(Coming Soon)*
-
 ### 📣 **Acknowledgments**
 - **Groq Inc.** for their revolutionary AI inference platform
 - **LangChain** team for excellent LLM orchestration tools
 - **Streamlit** for making web app development accessible
 - **Open source community** for invaluable libraries and tools
-
----
-
-<div align="center">
-
-### ⭐ **If you find this project useful, please give it a star!**
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/coldmail-pro&type=Date)](https://star-history.com/#yourusername/coldmail-pro&Date)
-
-</div>
 
 ---
 
